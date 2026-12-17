@@ -1,0 +1,27 @@
+{
+  "name": "december-9-oga-chow",
+  "version": "1.0.0",
+  "description": "",
+  "main": "App.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ekomobongessiet27-cloud/Oga-chow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ekomobongessiet27-cloud/Oga-chow/issues"
+  },
+  "homepage": "https://github.com/ekomobongessiet27-cloud/Oga-chow#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
